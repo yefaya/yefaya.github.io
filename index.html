@@ -4,149 +4,173 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resume - Instructional Aide</title>
+<title>Resume - Reliability Testing Technician</title>
 <style>
-  @page { size: A4; margin: 14mm; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: #f3f4f6;
-    color: #252b35;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 10.5pt;
-    line-height: 1.45;
-  }
+@page { size: A4; margin: 13mm; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f2f3f5;
+  color: #252b33;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.3pt;
+  line-height: 1.42;
+}
+.resume {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 20px auto;
+  padding: 13mm 16mm;
+  background: #fff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #29445e;
+  padding-bottom: 12px;
+  margin-bottom: 13px;
+}
+h1 {
+  margin: 0 0 5px;
+  font-size: 24pt;
+  letter-spacing: 1px;
+  color: #203a54;
+}
+.target {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #50677c;
+}
+.contact {
+  margin-top: 7px;
+  font-size: 9.3pt;
+  color: #555;
+  line-height: 1.55;
+}
+.photo {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+section { margin-top: 12px; }
+h2 {
+  margin: 0 0 7px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #aebbc8;
+  color: #203a54;
+  font-size: 11pt;
+  letter-spacing: .5px;
+}
+p { margin: 4px 0 6px; }
+.job { margin-bottom: 9px; }
+.job-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: bold;
+}
+.company { color: #29445e; }
+.date {
+  color: #666;
+  white-space: nowrap;
+  font-size: 9.2pt;
+}
+.position {
+  margin: 2px 0 4px;
+  color: #444;
+  font-style: italic;
+}
+ul { margin: 4px 0 0; padding-left: 18px; }
+li { margin-bottom: 3px; }
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.skills span {
+  padding: 4px 7px;
+  background: #eef2f5;
+  border-radius: 3px;
+  font-size: 9.2pt;
+}
+.small { color: #555; font-size: 9.3pt; }
+@media print {
+  body { background: #fff; }
   .resume {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 20px auto;
-    padding: 15mm 17mm;
-    background: #fff;
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
   }
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 2px solid #263b55;
-    padding-bottom: 13px;
-    margin-bottom: 15px;
-  }
-  h1 {
-    margin: 0 0 5px;
-    font-size: 25pt;
-    color: #203650;
-    letter-spacing: 1px;
-  }
-  .role {
-    color: #52677d;
-    font-size: 12pt;
-    font-weight: bold;
-  }
-  .contact {
-    margin-top: 8px;
-    font-size: 9.5pt;
-    color: #555;
-  }
-  .photo {
-    width: 105px;
-    height: 125px;
-    object-fit: cover;
-    border: 1px solid #ddd;
-  }
-  section { margin-top: 13px; }
-  h2 {
-    font-size: 11.5pt;
-    color: #203650;
-    border-bottom: 1px solid #b9c5d1;
-    padding-bottom: 4px;
-    margin: 0 0 8px;
-    text-transform: uppercase;
-    letter-spacing: .6px;
-  }
-  p { margin: 4px 0 7px; }
-  .job {
-    margin-bottom: 10px;
-  }
-  .job-head {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    font-weight: bold;
-  }
-  .company { color: #263b55; }
-  .date {
-    color: #666;
-    white-space: nowrap;
-    font-size: 9.5pt;
-  }
-  .position {
-    color: #444;
-    font-style: italic;
-    margin: 2px 0 4px;
-  }
-  ul {
-    margin: 4px 0 0;
-    padding-left: 18px;
-  }
-  li { margin-bottom: 3px; }
-  .skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .skills span {
-    background: #eef2f6;
-    padding: 4px 8px;
-    border-radius: 3px;
-    font-size: 9.5pt;
-  }
-  .small { color: #555; font-size: 9.5pt; }
-  @media print {
-    body { background: white; }
-    .resume {
-      margin: 0;
-      width: auto;
-      min-height: auto;
-      padding: 0;
-    }
-  }
+}
 </style>
 </head>
+
 <body>
 <div class="resume">
 
 <header>
   <div>
-    <h1>Jack</h1>
-    <div class="role">Instructional Aide | Teacher Assistant</div>
+    <h1>Huang Jie</h1>
+    <div class="target">Reliability Testing Technician | Laboratory Technician</div>
     <div class="contact">
       Email: 2200795064@qq.com<br>
       Phone: +86 [18312579785]<br>
-      Location: China | Open to U.S. Opportunities
+      Location: Shenzhen, China
     </div>
   </div>
   <img class="photo" src="profile.jpg" alt="Profile Photo">
 </header>
 
 <section>
-  <h2>Professional Summary</h2>
+  <h2>PROFESSIONAL SUMMARY</h2>
   <p>
-    Responsible and adaptable recent college graduate with practical work
-    experience in China and the United States. Experienced in workplace
-    communication, following safety procedures, supporting daily operations,
-    and working as part of a team.
+    Engineering-related college graduate with practical experience in
+    electronics manufacturing and IT technical support. Familiar with
+    production-site procedures, basic visual inspection, task execution
+    and workplace safety requirements.
   </p>
   <p>
-    I am genuinely interested in supporting children's learning and
-    development. I would enjoy helping teachers with classroom activities,
-    assisting students with their daily learning, and contributing to a safe,
-    positive, and welcoming school environment. I am patient, willing to learn,
-    and motivated to develop my skills in education support.
+    Detail-oriented and hands-on, with an interest in laboratory testing,
+    reliability testing and equipment maintenance. Able to follow work
+    instructions carefully, support daily technical operations and
+    communicate with colleagues effectively. Willing to learn laboratory
+    instruments and develop practical testing skills.
   </p>
 </section>
 
 <section>
-  <h2>Work Experience</h2>
+  <h2>WORK EXPERIENCE</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Shenzhen Qiutianwei Electronics Co., Ltd.</span>
+      <span class="date">Nov 2026 – Dec 2026</span>
+    </div>
+    <div class="position">Production Operator / Production Support</div>
+    <ul>
+      <li>Participated in daily electronics manufacturing operations and completed assigned production tasks according to work instructions.</li>
+      <li>Performed basic visual checks and assisted with material handling, labeling and production-related activities.</li>
+      <li>Followed production procedures and workplace safety requirements while maintaining attention to detail.</li>
+      <li>Worked with team members to support daily production operations and maintain an orderly working environment.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Shennan Circuits Co., Ltd.</span>
+      <span class="date">[2025.12-2026.3]</span>
+    </div>
+    <div class="position">IT Technical Support</div>
+    <ul>
+      <li>Provided daily IT technical support to employees and assisted with routine technical problems.</li>
+      <li>Helped maintain normal operation of workplace IT equipment and related systems.</li>
+      <li>Identified reported issues, communicated with users and assisted in resolving problems according to internal procedures.</li>
+      <li>Developed practical troubleshooting, communication and technical support skills in a manufacturing environment.</li>
+    </ul>
+  </div>
 
   <div class="job">
     <div class="job-head">
@@ -155,85 +179,49 @@
     </div>
     <div class="position">Lifeguard | United States</div>
     <ul>
-      <li>Helped maintain a safe environment by following established safety procedures and workplace rules.</li>
-      <li>Communicated with guests and team members in English in a multicultural working environment.</li>
-      <li>Stayed attentive and responsible while carrying out daily duties.</li>
-      <li>Worked collaboratively with colleagues and responded calmly to changing situations.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-head">
-      <span class="company">Shennan Circuits Co., Ltd.</span>
-      <span class="date">[2025.11-2026.3]</span>
-    </div>
-    <div class="position">IT Support</div>
-    <ul>
-      <li>Provided daily technical support and assisted employees with routine IT issues.</li>
-      <li>Communicated with colleagues to understand problems and help maintain normal workplace operations.</li>
-      <li>Followed internal procedures and worked with other team members to complete assigned tasks.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-head">
-      <span class="company">Shenzhen Qiutianwei Electronics Co., Ltd.</span>
-      <span class="date">Nov 2026 – Dec 2026</span>
-    </div>
-    <div class="position">Production Assistant</div>
-    <ul>
-      <li>Supported daily production activities and completed assigned tasks according to work instructions.</li>
-      <li>Performed basic visual checks and assisted with labeling and production-related handling tasks.</li>
-      <li>Maintained attention to detail, followed workplace safety requirements, and cooperated with production team members.</li>
+      <li>Followed established safety procedures and remained attentive to the working environment.</li>
+      <li>Communicated with customers and colleagues in English in a multicultural workplace.</li>
+      <li>Demonstrated responsibility, teamwork and the ability to follow operational rules.</li>
     </ul>
   </div>
 </section>
 
 <section>
-  <h2>Education</h2>
+  <h2>EDUCATION</h2>
   <div class="job-head">
     <span class="company">Shenzhen Institute of Information Technology</span>
-    <span class="date">Graduated: July 2026</span>
+    <span class="date">Jul 2026</span>
   </div>
   <div class="position">Associate Degree in AI Technology Applications</div>
   <p class="small">
-    Relevant learning: Computer Applications, Python Programming,
-    Artificial Intelligence Fundamentals, and Computer Applications.
+    Relevant coursework: Python Programming, Artificial Intelligence
+    Fundamentals, Machine Learning and Computer Vision / Image Processing.
   </p>
 </section>
 
 <section>
-  <h2>Skills</h2>
+  <h2>TECHNICAL SKILLS</h2>
   <div class="skills">
-    <span>English Communication</span>
+    <span>Electronics Manufacturing Environment</span>
+    <span>Basic Visual Inspection</span>
+    <span>IT Technical Support</span>
+    <span>Basic Troubleshooting</span>
+    <span>Work Instructions</span>
+    <span>Production Procedures</span>
+    <span>Workplace Safety</span>
+    <span>Python Fundamentals</span>
     <span>Microsoft Office</span>
-    <span>Teamwork</span>
-    <span>Workplace Safety Awareness</span>
-    <span>Task Organization</span>
-    <span>Basic IT Support</span>
-    <span>Adaptability</span>
-    <span>Cross-cultural Communication</span>
+    <span>English Reading</span>
   </div>
 </section>
 
 <section>
-  <h2>Interest in Education</h2>
-  <p>
-    I am particularly interested in working with elementary school students.
-    I would value the opportunity to support teachers, encourage students
-    during learning activities, and help create a positive classroom
-    atmosphere. Although I am at the beginning of my career in education,
-    I am enthusiastic about learning and willing to receive training and
-    guidance from experienced educators.
-  </p>
-</section>
-
-<section>
-  <h2>Additional Information</h2>
+  <h2>ADDITIONAL QUALIFICATIONS</h2>
   <ul>
     <li>CET-4 English proficiency certificate.</li>
-    <li>Previous experience working in the United States through the J-1 Summer Work Travel program.</li>
-    <li>Willing to complete required background checks and job-related training, subject to eligibility.</li>
+    <li>Previous work experience in both China and the United States.</li>
+    <li>Interested in reliability testing, laboratory operations and equipment maintenance.</li>
+    <li>Willing to receive training in optical microscopy, reliability testing equipment and failure analysis instruments.</li>
   </ul>
 </section>
 
