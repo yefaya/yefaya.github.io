@@ -1,431 +1,248 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resume - Manufacturing Engineering Assistant</title>
-
+<title>个人简历 - 制造工程技术员</title>
 <style>
-@page {
-    size: A4;
-    margin: 12mm 15mm;
-}
-
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
-    background: #edf0f3;
-    color: #263445;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 9.5pt;
-    line-height: 1.5;
+    padding: 30px 15px;
+    background: #eef1f4;
+    color: #252b33;
+    font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
 }
-
 .resume {
     width: 210mm;
     min-height: 297mm;
-    margin: 20px auto;
-    padding: 13mm 17mm;
+    margin: 0 auto;
+    padding: 17mm 19mm;
     background: #fff;
-    box-shadow: 0 2px 15px rgba(0,0,0,.08);
+    box-shadow: 0 3px 18px rgba(0,0,0,.08);
 }
-
-header {
+.header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
-    padding-bottom: 14px;
-    border-bottom: 2px solid #29435d;
+    padding-bottom: 18px;
+    border-bottom: 3px solid #174a70;
 }
-
-h1 {
-    margin: 0;
-    font-size: 26pt;
-    color: #20364c;
-    letter-spacing: 1px;
+.header-info h1 {
+    margin: 0 0 5px;
+    color: #173e5c;
+    font-size: 29px;
+    letter-spacing: 2px;
 }
-
 .position {
-    margin-top: 6px;
-    color: #526c85;
-    font-size: 10.5pt;
-    font-weight: bold;
-}
-
-.contact {
-    margin-top: 10px;
-    color: #596a79;
-    font-size: 9pt;
-    line-height: 1.8;
-}
-
-.profile-photo {
-    width: 100px;
-    height: 120px;
-    object-fit: cover;
-    border: 1px solid #d9dfe5;
-    border-radius: 3px;
-}
-
-section {
-    margin-top: 13px;
-}
-
-.section-title {
-    font-size: 10.5pt;
-    font-weight: bold;
-    color: #29435d;
-    letter-spacing: 1px;
-    border-bottom: 1px solid #d8e0e7;
-    padding-bottom: 4px;
-    margin-bottom: 8px;
-}
-
-p {
-    margin: 4px 0 6px;
-}
-
-.entry {
+    color: #26719a;
+    font-size: 16px;
+    font-weight: 600;
     margin-bottom: 9px;
 }
-
-.entry-heading {
+.contact {
+    color: #555f69;
+    font-size: 12px;
+    line-height: 1.9;
+}
+.photo {
+    width: 108px;
+    height: 135px;
+    object-fit: cover;
+    border: 1px solid #dce2e7;
+}
+.section {
+    margin-top: 19px;
+}
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #174a70;
+    font-size: 16px;
+    font-weight: 700;
+}
+.section-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #d7e0e7;
+}
+p {
+    margin: 5px 0;
+}
+.item {
+    margin-bottom: 12px;
+}
+.item-header {
     display: flex;
     justify-content: space-between;
-    gap: 10px;
-    font-weight: bold;
-}
-
-.date {
-    color: #687888;
-    font-weight: normal;
-    font-size: 9pt;
-    white-space: nowrap;
-}
-
-.company {
-    color: #536c83;
-    margin: 2px 0 4px;
-}
-
-ul {
-    padding-left: 18px;
-    margin: 4px 0;
-}
-
-li {
+    gap: 12px;
     margin-bottom: 3px;
 }
-
-.skills-grid {
+.item-title {
+    font-weight: 700;
+    color: #303b45;
+}
+.date {
+    color: #6e7882;
+    font-size: 12px;
+    white-space: nowrap;
+}
+ul {
+    margin: 5px 0 0;
+    padding-left: 19px;
+}
+li {
+    margin: 3px 0;
+}
+.skills {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 8px 16px;
+    gap: 7px 18px;
 }
-
-.skill-item strong {
-    color: #304b65;
+.skill {
+    padding: 5px 0;
+    border-bottom: 1px solid #edf0f2;
 }
-
-footer {
-    text-align: center;
-    margin-top: 14px;
-    border-top: 1px solid #d9e0e6;
-    padding-top: 7px;
-    color: #87929d;
-    font-size: 8pt;
+.skill strong {
+    color: #344b5d;
 }
-
+.summary {
+    color: #414b54;
+    text-align: justify;
+}
 @media print {
-    body {
-        background: white;
-    }
-
-    .resume {
-        width: 100%;
-        min-height: auto;
+    @page {
+        size: A4;
         margin: 0;
+    }
+    body {
         padding: 0;
+        background: #fff;
+    }
+    .resume {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
         box-shadow: none;
     }
-
-    section, .entry {
-        break-inside: avoid;
-    }
 }
-
-@media(max-width:700px) {
+@media screen and (max-width: 800px) {
     .resume {
         width: 100%;
-        margin: 0;
-        padding: 22px;
+        padding: 25px 20px;
     }
-
-    .profile-photo {
-        width: 80px;
-        height: 100px;
-    }
-
-    .skills-grid {
-        grid-template-columns: 1fr;
+    .header {
+        align-items: flex-start;
     }
 }
 </style>
 </head>
 
 <body>
-
 <div class="resume">
 
-<header>
-    <div>
-        <h1>Huang Jie</h1>
-
-        <div class="position">
-            Manufacturing Engineering / Equipment Engineering Assistant
+    <header class="header">
+        <div class="header-info">
+            <h1>黄杰</h1>
+            <div class="position">制造工程技术员 / 工艺技术员</div>
+            <div class="contact">
+                电话：[+86 18312579785]<br>
+                邮箱：[2200795064@qq.com]<br>
+                求职意向：制造工程、工艺技术、生产技术支持
+            </div>
         </div>
+        <img class="photo" src="profile.jpg" alt="个人照片">
+    </header>
 
-        <div class="contact">
-            Phone: [+86 18312579785]<br>
-            Email: [2200795064@qq.com]<br>
-            Location: [Guang Dong ShenZhen]
-        </div>
-    </div>
-
-    <img src="profile.jpg"
-         alt="Profile Photo"
-         class="profile-photo">
-</header>
-
-<section>
-    <div class="section-title">PROFESSIONAL SUMMARY</div>
-
-    <p>
-        2026 graduate with an Associate Degree in Artificial
-        Intelligence Technology Applications and practical
-        experience in corporate IT support, electronics
-        manufacturing and international work environments.
-    </p>
-
-    <p>
-        Familiar with computer hardware and basic technical
-        troubleshooting, with exposure to equipment-related
-        support activities. Have studied fundamental PLC
-        automation concepts, Linux and Python programming.
-        Comfortable working in production environments,
-        following established procedures and communicating
-        with colleagues. Interested in developing a career
-        in manufacturing engineering, equipment engineering
-        and engineering project coordination.
-    </p>
-</section>
-
-<section>
-    <div class="section-title">WORK EXPERIENCE</div>
-
-    <div class="entry">
-
-        <div class="entry-heading">
-            <span>IT Technical Support</span>
-            <span class="date">[2025.12-2026.3]</span>
-        </div>
-
-        <div class="company">
-            Shennan Circuits Co., Ltd. | China
-        </div>
-
-        <ul>
-            <li>
-                Provided routine IT technical support within
-                a corporate working environment.
-            </li>
-            <li>
-                Assisted with technical issues involving
-                computers and related equipment.
-            </li>
-            <li>
-                Gained exposure to equipment-related technical
-                support and basic troubleshooting activities.
-            </li>
-            <li>
-                Coordinated with relevant departments to
-                address daily technical requirements and
-                follow up on reported issues.
-            </li>
-        </ul>
-
-    </div>
-
-    <div class="entry">
-
-        <div class="entry-heading">
-            <span>Production Operator</span>
-            <span class="date">Nov – Dec 2026</span>
-        </div>
-
-        <div class="company">
-            Qiutianwei Electronics Co., Ltd. | China
-        </div>
-
-        <ul>
-            <li>
-                Worked in an electronics manufacturing
-                production department, following established
-                operating procedures.
-            </li>
-            <li>
-                Participated in production unloading,
-                visual product inspection and labeling tasks.
-            </li>
-            <li>
-                Completed assigned production activities
-                with attention to operational requirements
-                and work details.
-            </li>
-            <li>
-                Gained practical exposure to on-site
-                manufacturing operations and production workflows.
-            </li>
-        </ul>
-
-    </div>
-
-    <div class="entry">
-
-        <div class="entry-heading">
-            <span>Lifeguard | J-1 Summer Work Travel Program</span>
-            <span class="date">Jun – Sep 2026</span>
-        </div>
-
-        <div class="company">
-            Continental Pools LLC | United States
-        </div>
-
-        <ul>
-            <li>
-                Gained practical work experience in an
-                English-speaking environment.
-            </li>
-            <li>
-                Communicated with coworkers and customers
-                in English during daily operations.
-            </li>
-            <li>
-                Followed workplace rules and safety procedures
-                while carrying out assigned responsibilities.
-            </li>
-            <li>
-                Developed adaptability, teamwork and
-                cross-cultural communication skills.
-            </li>
-        </ul>
-
-    </div>
-</section>
-
-<section>
-    <div class="section-title">EDUCATION</div>
-
-    <div class="entry">
-
-        <div class="entry-heading">
-            <span>Shenzhen Institute of Information Technology</span>
-            <span class="date">2026</span>
-        </div>
-
-        <div class="company">
-            Associate Degree in Artificial Intelligence
-            Technology Applications
-        </div>
-
-        <p>
-            Relevant Coursework: Python Programming,
-            Machine Learning, Artificial Intelligence
-            Fundamentals, Computer Vision and Image Processing.
+    <section class="section">
+        <div class="section-title">个人简介</div>
+        <p class="summary">
+            2026届大专毕业生，毕业于深圳信息职业技术学院人工智能技术应用专业。
+            具备电子制造生产现场工作经历及企业IT技术支持经历，了解基本生产作业流程，
+            有产品外观检查、生产辅助作业及日常技术问题跟进经验。
+            学习过Python、Linux及PLC自动化基础知识，能够使用Excel进行基础数据整理。
+            具备英语日常沟通能力及美国海外工作经历，希望在制造工程、工艺技术及生产技术支持方向持续学习和发展。
         </p>
+    </section>
 
-    </div>
-</section>
+    <section class="section">
+        <div class="section-title">工作经历</div>
 
-<section>
-    <div class="section-title">TECHNICAL SKILLS</div>
-
-    <div class="skills-grid">
-
-        <div class="skill-item">
-            <strong>Equipment Technical Support</strong><br>
-            Corporate IT support experience and exposure
-            to equipment-related troubleshooting.
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">深圳秋田微电子股份有限公司｜生产操作员</span>
+                <span class="date">2026.11 – 2026.12</span>
+            </div>
+            <ul>
+                <li>参与电子制造生产现场日常作业，按照生产要求完成相关操作任务。</li>
+                <li>接触产品外观检查、标签处理、卸料及其他生产辅助工作。</li>
+                <li>按照现场作业要求执行生产流程，关注产品状态及作业规范。</li>
+                <li>熟悉电子制造现场的基本工作环境，对生产流程和现场质量要求有初步认识。</li>
+            </ul>
         </div>
 
-        <div class="skill-item">
-            <strong>PLC & Industrial Automation</strong><br>
-            Familiar with basic PLC control concepts
-            and industrial automation fundamentals.
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">深南电路｜IT技术支持</span>
+                <span class="date">[2025.12-2026.3]</span>
+            </div>
+            <ul>
+                <li>参与企业日常IT技术支持工作，协助处理电脑及相关设备的基础技术问题。</li>
+                <li>根据问题情况进行初步排查，并配合相关人员跟进问题处理进度。</li>
+                <li>与相关部门沟通工作需求，协助保障日常办公及技术支持工作的正常开展。</li>
+            </ul>
         </div>
 
-        <div class="skill-item">
-            <strong>Computer Technologies</strong><br>
-            Basic knowledge of Python, Linux and
-            computer hardware.
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">Continental Pools LLC｜救生员（J-1 Summer Work Travel）</span>
+                <span class="date">2026.06 – 2026.09</span>
+            </div>
+            <ul>
+                <li>在美国参与季节性工作，与不同国家和文化背景的同事进行日常英语沟通。</li>
+                <li>按照工作规范执行安全检查及现场工作要求。</li>
+                <li>具备一定的跨文化沟通能力、团队协作意识及现场应变能力。</li>
+            </ul>
         </div>
+    </section>
 
-        <div class="skill-item">
-            <strong>Office Applications</strong><br>
-            Familiar with daily computer operations
-            and basic Microsoft Excel applications.
+    <section class="section">
+        <div class="section-title">教育背景</div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">深圳信息职业技术学院｜人工智能技术应用｜大专</span>
+                <span class="date">2026年毕业</span>
+            </div>
+            <p>相关课程：Python程序设计、机器学习基础、人工智能基础、计算机视觉与图像处理。</p>
         </div>
+    </section>
 
-        <div class="skill-item">
-            <strong>Manufacturing Operations</strong><br>
-            Practical experience in electronics
-            manufacturing production environments.
+    <section class="section">
+        <div class="section-title">专业技能</div>
+        <div class="skills">
+            <div class="skill"><strong>办公软件：</strong>Excel基础操作、数据录入与表格整理</div>
+            <div class="skill"><strong>自动化基础：</strong>了解PLC基本控制概念</div>
+            <div class="skill"><strong>技术基础：</strong>Python、Linux基础操作</div>
+            <div class="skill"><strong>生产现场：</strong>了解电子制造生产作业及外观检查</div>
+            <div class="skill"><strong>技术支持：</strong>电脑及相关设备基础问题排查</div>
+            <div class="skill"><strong>沟通协作：</strong>具备跨部门沟通及英语日常交流经验</div>
         </div>
+    </section>
 
-        <div class="skill-item">
-            <strong>Communication & Coordination</strong><br>
-            Experience working with colleagues in
-            domestic and international environments.
-        </div>
-
-    </div>
-</section>
-
-<section>
-    <div class="section-title">LANGUAGES</div>
-
-    <p>
-        <strong>Chinese:</strong> Native
-    </p>
-
-    <p>
-        <strong>English:</strong> CET-4; practical workplace
-        communication experience in the United States.
-    </p>
-</section>
-
-<section>
-    <div class="section-title">PERSONAL STRENGTHS</div>
-
-    <p>
-        Responsible and adaptable, with a technical learning
-        background and practical manufacturing experience.
-        Willing to learn new equipment and engineering
-        processes, follow established procedures and
-        contribute to team objectives.
-    </p>
-</section>
-
-<footer>
-    References available upon request.
-</footer>
+    <section class="section">
+        <div class="section-title">语言能力</div>
+        <p><strong>中文：</strong>母语</p>
+        <p><strong>英语：</strong>CET-4，具备海外工作及日常英语沟通经验。</p>
+    </section>
 
 </div>
-
 </body>
 </html>
