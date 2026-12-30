@@ -1,114 +1,261 @@
+
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>黄杰 - PLC自动化技术员简历</title>
+<title>Resume - Weighbridge Operator</title>
 <style>
-  *{box-sizing:border-box}
-  body{margin:0;background:#eef1f4;color:#263238;font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}
-  .page{width:210mm;min-height:297mm;margin:18px auto;background:#fff;padding:15mm 16mm 13mm;box-shadow:0 4px 24px rgba(20,35,50,.10)}
-  header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #263d50;padding-bottom:13px;margin-bottom:14px}
-  .name{font-size:29px;font-weight:700;letter-spacing:2px;color:#20384c}
-  .target{font-size:14px;color:#496477;margin-top:7px}
-  .meta{font-size:11px;line-height:1.9;color:#5b6872;margin-top:8px}
-  .photo{width:90px;height:112px;object-fit:cover;border:1px solid #d7dde2;border-radius:2px}
-  section{margin:12px 0 0}
-  h2{font-size:15px;color:#20384c;margin:0 0 8px;padding:0 0 5px;border-bottom:1px solid #d7e0e7;letter-spacing:1px}
-  p{font-size:11.5px;line-height:1.75;margin:3px 0}
-  .item{margin:0 0 8px}
-  .line{display:flex;justify-content:space-between;gap:12px;font-size:12px;font-weight:700;color:#2c3e50}
-  .sub{font-size:10.5px;color:#697780;margin-top:2px}
-  ul{margin:4px 0 0;padding-left:17px}
-  li{font-size:11px;line-height:1.65;margin:1px 0}
-  .skills{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px}
-  .skill{font-size:11px;line-height:1.65}
-  .skill b{color:#304b60}
-  .note{font-size:10px;color:#77838c;margin-top:8px}
-  @media print{
-    body{background:#fff}
-    .page{margin:0;width:210mm;min-height:297mm;box-shadow:none;padding:13mm 15mm 11mm}
-    @page{size:A4;margin:0}
-  }
-  @media screen and (max-width:800px){.page{width:100%;min-height:0;margin:0;padding:24px}}
+@page { size:A4; margin:13mm 15mm; }
+* { box-sizing:border-box; }
+body {
+    margin:0; background:#edf0f3; color:#263445;
+    font-family:Arial,Helvetica,sans-serif;
+    font-size:9.5pt; line-height:1.48;
+}
+.resume {
+    width:210mm; min-height:297mm; margin:20px auto;
+    padding:14mm 17mm; background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+header {
+    display:flex; justify-content:space-between;
+    align-items:center; border-bottom:2px solid #29435d;
+    padding-bottom:14px; gap:20px;
+}
+h1 { font-size:26pt; margin:0; color:#20364c; }
+.position {
+    color:#526c85; font-weight:bold;
+    font-size:11pt; margin-top:5px;
+}
+.contact { margin-top:10px; color:#596a79; font-size:9pt; }
+.profile-photo {
+    width:100px; height:120px;
+    object-fit:cover; border:1px solid #d9dfe5;
+    border-radius:3px;
+}
+section { margin-top:14px; }
+.section-title {
+    font-size:10.5pt; font-weight:bold;
+    color:#29435d; letter-spacing:1px;
+    border-bottom:1px solid #d8e0e7;
+    padding-bottom:4px; margin-bottom:8px;
+}
+p { margin:4px 0 6px; }
+.entry { margin-bottom:10px; }
+.entry-heading {
+    display:flex; justify-content:space-between;
+    font-weight:bold; gap:10px;
+}
+.date { color:#687888; font-weight:normal; font-size:9pt; }
+.company { color:#536c83; margin:2px 0 4px; }
+ul { padding-left:18px; margin:4px 0; }
+li { margin-bottom:3px; }
+.skills-grid {
+    display:grid; grid-template-columns:1fr 1fr;
+    gap:7px 16px;
+}
+.skill-item strong { color:#304b65; }
+footer {
+    text-align:center; margin-top:15px;
+    border-top:1px solid #d9e0e6;
+    padding-top:7px; color:#87929d; font-size:8pt;
+}
+@media print {
+    body { background:white; }
+    .resume {
+        width:100%; min-height:auto; margin:0;
+        padding:0; box-shadow:none;
+    }
+    section,.entry { break-inside:avoid; }
+}
+@media(max-width:700px) {
+    .resume { width:100%; margin:0; padding:22px; }
+    .profile-photo { width:80px; height:100px; }
+    .skills-grid { grid-template-columns:1fr; }
+}
 </style>
 </head>
 <body>
-<div class="page">
-  <header>
+<div class="resume">
+
+<header>
     <div>
-      <div class="name">黄杰</div>
-      <div class="target">求职意向：PLC自动化技术员 / 自动化助理工程师</div>
-      <div class="meta">
-        年龄：22岁　｜　学历：大专　｜　毕业时间：2026年7月<br>
-        求职地点：深圳 / 东莞 / 惠州　｜　电话：18312579785　｜　邮箱：2200795064@qq.com
-      </div>
+        <h1>YOUR NAME</h1>
+        <div class="position">Weighbridge Operator | Warehouse Operations</div>
+        <div class="contact">
+            Phone: [Your Phone Number]<br>
+            Email: [Your Email Address]<br>
+            Location: [Your Current Location]
+        </div>
     </div>
-    <img class="photo" src="profile.jpg" alt="个人照片">
-  </header>
+    <img src="profile.jpg" alt="Profile Photo" class="profile-photo">
+</header>
 
-  <section>
-    <h2>个人简介</h2>
-    <p>人工智能技术应用专业毕业，专业学习方向涉及机器人及智能设备基础。对工业自动化、PLC控制和设备维护方向有明确兴趣，具备基础计算机软硬件维护经验，能够使用英语进行日常工作沟通。希望从自动化设备技术员、PLC助理等岗位入手，在现场工作中积累电气控制、设备调试及故障排查经验。</p>
-  </section>
+<section>
+    <div class="section-title">PROFESSIONAL SUMMARY</div>
+    <p>
+        Detail-oriented and responsible graduate with experience
+        in IT technical support, production operations and
+        international workplace environments. Familiar with
+        computer operations, Excel spreadsheets, routine data
+        entry and record organization.
+    </p>
+    <p>
+        Able to follow established procedures, communicate
+        effectively with colleagues and adapt to on-site working
+        environments. Values accuracy, accountability and
+        teamwork. Interested in developing a career in
+        weighbridge operations and warehouse management.
+    </p>
+</section>
 
-  <section>
-    <h2>教育经历</h2>
-    <div class="item">
-      <div class="line"><span>深圳信息职业技术大学</span><span>2023.09 — 2026.07</span></div>
-      <div class="sub">人工智能技术应用｜大专</div>
-      <p>学习人工智能及机器人相关基础知识，具备一定的计算机、软件应用和技术问题分析基础。</p>
+<section>
+    <div class="section-title">WORK EXPERIENCE</div>
+
+    <div class="entry">
+        <div class="entry-heading">
+            <span>IT Technical Support</span>
+            <span class="date">[Employment Period]</span>
+        </div>
+        <div class="company">
+            Shennan Circuits Co., Ltd. | China
+        </div>
+        <ul>
+            <li>
+                Provided routine IT support for workplace
+                computers and related office equipment.
+            </li>
+            <li>
+                Assisted with basic computer troubleshooting
+                and daily technical support requests.
+            </li>
+            <li>
+                Used Microsoft Excel for routine data entry,
+                spreadsheet organization, sorting and
+                basic information management.
+            </li>
+            <li>
+                Followed workplace procedures and coordinated
+                with colleagues to address daily operational
+                issues.
+            </li>
+        </ul>
     </div>
-  </section>
 
-  <section>
-    <h2>专业技能</h2>
-    <div class="skills">
-      <div class="skill"><b>PLC基础：</b>了解PLC输入/输出、扫描周期、基本逻辑控制及自锁等基础概念。</div>
-      <div class="skill"><b>控制逻辑：</b>学习AND、OR、NOT逻辑，了解输送带启停等基础控制案例。</div>
-      <div class="skill"><b>自动化学习：</b>正在学习梯形图及电气控制基础，愿意从现场接线、设备点检和辅助调试做起。</div>
-      <div class="skill"><b>计算机基础：</b>熟悉Windows系统及常见软硬件、网络和外设问题处理；具备Linux基础。</div>
-      <div class="skill"><b>办公与沟通：</b>能够使用Office进行基础文档整理，英语可用于日常工作交流。</div>
-      <div class="skill"><b>语言证书：</b>CET-4，通过大学英语四级。</div>
+    <div class="entry">
+        <div class="entry-heading">
+            <span>Production Operator</span>
+            <span class="date">Nov – Dec 2026</span>
+        </div>
+        <div class="company">
+            Qiutianwei Electronics Co., Ltd. | China
+        </div>
+        <ul>
+            <li>
+                Worked in a production department and followed
+                established operating procedures.
+            </li>
+            <li>
+                Assisted with unloading operations, product
+                visual inspection and labeling tasks.
+            </li>
+            <li>
+                Performed routine checks and handled assigned
+                production tasks with attention to detail.
+            </li>
+            <li>
+                Adapted to an on-site manufacturing environment
+                and maintained work discipline.
+            </li>
+        </ul>
     </div>
-  </section>
 
-  <section>
-    <h2>工作经历</h2>
-    <div class="item">
-      <div class="line"><span>大型央企项目｜IT桌面技术支持（驻场）</span><span>约3个月</span></div>
-      <ul>
-        <li>负责办公电脑、操作系统、常用软件及打印机等设备的日常维护。</li>
-        <li>协助处理网络连接、外设故障及用户日常IT问题，跟进问题处理结果。</li>
-        <li>积累了基础设备维护、故障定位、现场沟通及按流程处理问题的经验。</li>
-      </ul>
+    <div class="entry">
+        <div class="entry-heading">
+            <span>Lifeguard – J-1 Summer Work Travel</span>
+            <span class="date">Jun – Sep 2026</span>
+        </div>
+        <div class="company">
+            Continental Pools LLC | United States
+        </div>
+        <ul>
+            <li>
+                Worked in an English-speaking environment
+                and communicated with coworkers and customers.
+            </li>
+            <li>
+                Followed workplace rules and safety procedures
+                while performing assigned responsibilities.
+            </li>
+            <li>
+                Developed practical communication,
+                adaptability and teamwork skills through
+                international work experience.
+            </li>
+        </ul>
     </div>
-    <div class="item">
-      <div class="line"><span>Continental Pools LLC｜美国现场工作人员</span><span>2026.06 — 2026.09</span></div>
-      <ul>
-        <li>在美国工作约4个月，使用英语与同事及现场人员沟通协作。</li>
-        <li>按照现场要求执行日常工作，遵守安全规范及岗位操作流程。</li>
-        <li>具备一定的英语实际沟通能力和跨文化工作适应能力。</li>
-      </ul>
-    </div>
-  </section>
+</section>
 
-  <section>
-    <h2>学习实践</h2>
-    <div class="item">
-      <div class="line"><span>PLC与工业自动化基础学习</span><span>持续学习中</span></div>
-      <ul>
-        <li>围绕PLC输入/输出、基本逻辑、自锁及扫描周期开展基础学习。</li>
-        <li>结合输送带启停案例理解基本控制流程，正在进一步学习梯形图、触点与线圈等内容。</li>
-        <li>目前属于基础学习阶段，尚无独立PLC项目交付及产线现场调试经验。</li>
-      </ul>
+<section>
+    <div class="section-title">EDUCATION</div>
+    <div class="entry">
+        <div class="entry-heading">
+            <span>Shenzhen Institute of Information Technology</span>
+            <span class="date">2026</span>
+        </div>
+        <div class="company">
+            Associate Degree in Artificial Intelligence
+            Technology Applications
+        </div>
+        <p>
+            Relevant coursework: Python Programming,
+            Artificial Intelligence Fundamentals,
+            Machine Learning and Computer Vision.
+        </p>
     </div>
-  </section>
+</section>
 
-  <section>
-    <h2>自我评价</h2>
-    <p>做事踏实，愿意从基础岗位和现场工作学起；对设备运行及自动化控制有学习兴趣，能够接受必要的现场实践、轮班及岗位培训。希望在实际工作中逐步提升PLC编程、电气控制、设备维护和故障分析能力。</p>
-  </section>
+<section>
+    <div class="section-title">CORE SKILLS</div>
+    <div class="skills-grid">
+        <div class="skill-item">
+            <strong>Microsoft Excel</strong><br>
+            Data entry, spreadsheet organization,
+            sorting and basic statistics.
+        </div>
+        <div class="skill-item">
+            <strong>Computer Operations</strong><br>
+            Daily computer use and basic IT troubleshooting.
+        </div>
+        <div class="skill-item">
+            <strong>Data Accuracy</strong><br>
+            Attention to detail and careful information handling.
+        </div>
+        <div class="skill-item">
+            <strong>Workplace Operations</strong><br>
+            Procedure compliance and production site experience.
+        </div>
+        <div class="skill-item">
+            <strong>Communication</strong><br>
+            Teamwork and cross-cultural communication.
+        </div>
+        <div class="skill-item">
+            <strong>Personal Qualities</strong><br>
+            Responsibility, adaptability and execution.
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">LANGUAGES</div>
+    <p><strong>Chinese:</strong> Native</p>
+    <p><strong>English:</strong> CET-4; practical workplace communication experience in the United States.</p>
+</section>
+
+<footer>
+    References available upon request.
+</footer>
 
 </div>
 </body>
