@@ -1,151 +1,240 @@
 
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>个人简历 - 国际物流操作助理</title>
+<title>Resume - Instructional Aide</title>
 <style>
-*{box-sizing:border-box}
-body{
-  margin:0;padding:28px 15px;background:#eef1f4;
-  color:#27313a;font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;
-  font-size:13px;line-height:1.65
-}
-.resume{
-  width:210mm;min-height:297mm;margin:auto;padding:17mm 19mm;
-  background:#fff;box-shadow:0 3px 18px rgba(0,0,0,.08)
-}
-.header{
-  display:flex;justify-content:space-between;align-items:center;
-  padding-bottom:17px;border-bottom:3px solid #174a70
-}
-h1{margin:0 0 5px;color:#173e5c;font-size:29px;letter-spacing:2px}
-.position{color:#26719a;font-size:15px;font-weight:bold;margin-bottom:9px}
-.contact{color:#59636d;font-size:12px;line-height:1.9}
-.photo{width:105px;height:132px;object-fit:cover;border:1px solid #dce2e7}
-.section{margin-top:18px}
-.section-title{
-  display:flex;align-items:center;gap:10px;margin-bottom:9px;
-  color:#174a70;font-size:15px;font-weight:bold
-}
-.section-title:after{content:"";height:1px;background:#d7e0e7;flex:1}
-.summary{margin:0;text-align:justify;color:#414b54}
-.item{margin-bottom:11px}
-.item-header{display:flex;justify-content:space-between;gap:12px;margin-bottom:3px}
-.item-title{color:#303b45;font-weight:bold}
-.date{color:#6e7882;font-size:12px;white-space:nowrap}
-ul{margin:5px 0 0;padding-left:19px}
-li{margin:3px 0}
-.skills{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
-.skill{padding:5px 0;border-bottom:1px solid #edf0f2}
-.skill strong{color:#344b5d}
-@media print{
-  @page{size:A4;margin:0}
-  body{padding:0;background:#fff}
-  .resume{width:210mm;min-height:297mm;margin:0;box-shadow:none}
-}
-@media screen and (max-width:800px){
-  .resume{width:100%;padding:25px 20px}
-  .header{align-items:flex-start}
-}
+  @page { size: A4; margin: 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f3f4f6;
+    color: #252b35;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+  .resume {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    padding: 15mm 17mm;
+    background: #fff;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #263b55;
+    padding-bottom: 13px;
+    margin-bottom: 15px;
+  }
+  h1 {
+    margin: 0 0 5px;
+    font-size: 25pt;
+    color: #203650;
+    letter-spacing: 1px;
+  }
+  .role {
+    color: #52677d;
+    font-size: 12pt;
+    font-weight: bold;
+  }
+  .contact {
+    margin-top: 8px;
+    font-size: 9.5pt;
+    color: #555;
+  }
+  .photo {
+    width: 105px;
+    height: 125px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+  }
+  section { margin-top: 13px; }
+  h2 {
+    font-size: 11.5pt;
+    color: #203650;
+    border-bottom: 1px solid #b9c5d1;
+    padding-bottom: 4px;
+    margin: 0 0 8px;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+  }
+  p { margin: 4px 0 7px; }
+  .job {
+    margin-bottom: 10px;
+  }
+  .job-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-weight: bold;
+  }
+  .company { color: #263b55; }
+  .date {
+    color: #666;
+    white-space: nowrap;
+    font-size: 9.5pt;
+  }
+  .position {
+    color: #444;
+    font-style: italic;
+    margin: 2px 0 4px;
+  }
+  ul {
+    margin: 4px 0 0;
+    padding-left: 18px;
+  }
+  li { margin-bottom: 3px; }
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .skills span {
+    background: #eef2f6;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 9.5pt;
+  }
+  .small { color: #555; font-size: 9.5pt; }
+  @media print {
+    body { background: white; }
+    .resume {
+      margin: 0;
+      width: auto;
+      min-height: auto;
+      padding: 0;
+    }
+  }
 </style>
 </head>
 <body>
 <div class="resume">
 
-<header class="header">
+<header>
   <div>
-    <h1>黄杰</h1>
-    <div class="position">国际物流操作助理 / 货运客服专员</div>
+    <h1>Jack</h1>
+    <div class="role">Instructional Aide | Teacher Assistant</div>
     <div class="contact">
-      电话：[+86 18312579785]<br>
-      邮箱：[2200795064@qq.com]<br>
-      求职意向：国际物流、货运操作、客户服务
+      Email: 2200795064@qq.com<br>
+      Phone: +86 [18312579785]<br>
+      Location: China | Open to U.S. Opportunities
     </div>
   </div>
-  <img class="photo" src="profile.jpg" alt="个人照片">
+  <img class="photo" src="profile.jpg" alt="Profile Photo">
 </header>
 
-<section class="section">
-  <div class="section-title">个人简介</div>
-  <p class="summary">
-    2026届大专毕业生，毕业于深圳信息职业技术学院人工智能技术应用专业，
-    已通过大学英语四级。具备企业IT技术支持、电子制造生产现场及美国海外工作经历，
-    有日常英语沟通、问题跟进、信息整理和团队协作经验。
-    能够使用Excel进行基础表格整理和数据录入，做事认真，具有较强的学习适应能力。
-    希望从国际物流操作、货运客服及订单协调岗位入手，逐步掌握国际货运业务流程。
+<section>
+  <h2>Professional Summary</h2>
+  <p>
+    Responsible and adaptable recent college graduate with practical work
+    experience in China and the United States. Experienced in workplace
+    communication, following safety procedures, supporting daily operations,
+    and working as part of a team.
+  </p>
+  <p>
+    I am genuinely interested in supporting children's learning and
+    development. I would enjoy helping teachers with classroom activities,
+    assisting students with their daily learning, and contributing to a safe,
+    positive, and welcoming school environment. I am patient, willing to learn,
+    and motivated to develop my skills in education support.
   </p>
 </section>
 
-<section class="section">
-  <div class="section-title">工作经历</div>
+<section>
+  <h2>Work Experience</h2>
 
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">深南电路｜IT技术支持</span>
-      <span class="date">[2025.12-2026.3]</span>
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Continental Pools LLC</span>
+      <span class="date">Jun 2026 – Sep 2026</span>
     </div>
+    <div class="position">Lifeguard | United States</div>
     <ul>
-      <li>参与企业日常IT技术支持工作，协助处理电脑及相关设备的基础技术问题。</li>
-      <li>根据问题情况进行初步排查，跟进问题处理进度，及时反馈相关情况。</li>
-      <li>与相关部门沟通工作需求，配合完成日常技术支持事项。</li>
-      <li>在工作中培养了问题处理、沟通协调及服务意识。</li>
+      <li>Helped maintain a safe environment by following established safety procedures and workplace rules.</li>
+      <li>Communicated with guests and team members in English in a multicultural working environment.</li>
+      <li>Stayed attentive and responsible while carrying out daily duties.</li>
+      <li>Worked collaboratively with colleagues and responded calmly to changing situations.</li>
     </ul>
   </div>
 
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">深圳秋田微电子股份有限公司｜生产操作员</span>
-      <span class="date">2026.11 – 2026.12</span>
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Shennan Circuits Co., Ltd.</span>
+      <span class="date">[Employment Dates]</span>
     </div>
+    <div class="position">IT Support</div>
     <ul>
-      <li>参与电子制造生产现场日常作业，按照生产要求完成相关操作任务。</li>
-      <li>接触产品外观检查、标签处理、卸料及生产辅助工作。</li>
-      <li>按照现场作业要求执行工作流程，关注产品状态及作业规范。</li>
+      <li>Provided daily technical support and assisted employees with routine IT issues.</li>
+      <li>Communicated with colleagues to understand problems and help maintain normal workplace operations.</li>
+      <li>Followed internal procedures and worked with other team members to complete assigned tasks.</li>
     </ul>
   </div>
 
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">Continental Pools LLC｜救生员（美国 J-1 项目）</span>
-      <span class="date">2026.06 – 2026.09</span>
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Shenzhen Qiutianwei Electronics Co., Ltd.</span>
+      <span class="date">Nov 2026 – Dec 2026</span>
     </div>
+    <div class="position">Production Assistant</div>
     <ul>
-      <li>在美国参与为期约四个月的海外工作项目，适应不同文化背景的工作环境。</li>
-      <li>使用英语与同事及相关人员进行日常工作沟通。</li>
-      <li>按照工作规范执行现场任务，具备责任意识和团队协作能力。</li>
+      <li>Supported daily production activities and completed assigned tasks according to work instructions.</li>
+      <li>Performed basic visual checks and assisted with labeling and production-related handling tasks.</li>
+      <li>Maintained attention to detail, followed workplace safety requirements, and cooperated with production team members.</li>
     </ul>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-title">教育背景</div>
-  <div class="item">
-    <div class="item-header">
-      <span class="item-title">深圳信息职业技术学院｜人工智能技术应用｜大专</span>
-      <span class="date">2026年毕业</span>
-    </div>
-    <p>相关课程：Python程序设计、机器学习基础、人工智能基础、计算机视觉与图像处理。</p>
+<section>
+  <h2>Education</h2>
+  <div class="job-head">
+    <span class="company">Shenzhen Institute of Information Technology</span>
+    <span class="date">Graduated: July 2026</span>
   </div>
+  <div class="position">Associate Degree in AI Technology Applications</div>
+  <p class="small">
+    Relevant learning: Computer Applications, Python Programming,
+    Artificial Intelligence Fundamentals, and Computer Applications.
+  </p>
 </section>
 
-<section class="section">
-  <div class="section-title">专业技能</div>
+<section>
+  <h2>Skills</h2>
   <div class="skills">
-    <div class="skill"><strong>英语能力：</strong>大学英语四级，具备海外工作沟通经验</div>
-    <div class="skill"><strong>办公软件：</strong>Excel基础操作、数据录入、表格整理</div>
-    <div class="skill"><strong>沟通协调：</strong>日常工作沟通、问题反馈与跟进</div>
-    <div class="skill"><strong>信息处理：</strong>基础信息整理、记录与更新</div>
-    <div class="skill"><strong>技术基础：</strong>Python、Linux基础知识</div>
-    <div class="skill"><strong>工作能力：</strong>学习适应、责任意识、团队协作</div>
+    <span>English Communication</span>
+    <span>Microsoft Office</span>
+    <span>Teamwork</span>
+    <span>Workplace Safety Awareness</span>
+    <span>Task Organization</span>
+    <span>Basic IT Support</span>
+    <span>Adaptability</span>
+    <span>Cross-cultural Communication</span>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-title">语言能力</div>
-  <p><strong>中文：</strong>母语</p>
-  <p><strong>英语：</strong>CET-4，具备美国工作环境下的日常英语沟通经验。</p>
+<section>
+  <h2>Interest in Education</h2>
+  <p>
+    I am particularly interested in working with elementary school students.
+    I would value the opportunity to support teachers, encourage students
+    during learning activities, and help create a positive classroom
+    atmosphere. Although I am at the beginning of my career in education,
+    I am enthusiastic about learning and willing to receive training and
+    guidance from experienced educators.
+  </p>
+</section>
+
+<section>
+  <h2>Additional Information</h2>
+  <ul>
+    <li>CET-4 English proficiency certificate.</li>
+    <li>Previous experience working in the United States through the J-1 Summer Work Travel program.</li>
+    <li>Willing to complete required background checks and job-related training, subject to eligibility.</li>
+  </ul>
 </section>
 
 </div>
